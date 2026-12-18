@@ -1,0 +1,21 @@
+{
+  "name": "playpitch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PlayPitch: SU control plane and site databases, sample data and a live simulator.",
+  "scripts": {
+    "db:migrate": "node scripts/migrate.js",
+    "db:sample": "node scripts/seed-sample.js",
+    "db:check": "node scripts/check.js",
+    "simulate": "node scripts/simulate.js",
+    "test": "bash scripts/test-all.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.0.2",
+    "pg": "^8.13.1"
+  }
+}

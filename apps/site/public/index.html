@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlayPitch · Live cricket, football and casino games</title>
+  <meta name="description" content="Play live cricket, football and casino games with credits. 18+ only. Play responsibly.">
+  <link rel="stylesheet" href="/assets/home.css">
+  <script src="/assets/home.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">P</span><span data-site-name>PlayPitch</span></a>
+      <button id="login-btn" class="btn btn-primary" type="button">Login</button>
+      <div id="user" class="user" hidden><span class="name"></span><span class="bal"></span><a class="btn btn-ghost" href="/account">My account</a></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Every ball, every over, live.</h1>
+      <p>Follow cricket and football as it happens, call the next session, and try a spin at the tables. All with credits from your site.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="#live">Live matches</a>
+        <button id="hero-login" class="btn btn-primary" type="button">Login</button>
+      </div>
+    </section>
+
+    <section id="live" aria-labelledby="live-h">
+      <h2 id="live-h">Live and upcoming</h2>
+      <div id="matches" class="strip" aria-live="polite">
+        <div class="match ph"></div><div class="match ph"></div><div class="match ph"></div><div class="match ph"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <div class="steps">
+        <div class="step"><h3>Get your login</h3><p>Your site admin or manager makes your account and gives you your first credits.</p></div>
+        <div class="step"><h3>Pick a match or a table</h3><p>Session, fancy and match odds on live cricket and football, or a casino round.</p></div>
+        <div class="step"><h3>Track every credit</h3><p>Your account shows each credit in and out, and how you did on each game.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="games-h">
+      <h2 id="games-h">Games on this site</h2>
+      <div id="games" class="games"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><span class="age" aria-label="18 plus">18+</span>Credits are for play only and have no cash value.</div>
+      <nav><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/responsible.html">Responsible play</a></nav>
+    </div>
+  </footer>
+
+  <dialog id="login" aria-labelledby="login-h">
+    <form id="login-form" method="dialog" novalidate>
+      <h2 id="login-h">Login</h2>
+      <p id="login-err" class="err" role="alert" hidden></p>
+      <label>Email <input name="email" type="email" autocomplete="username" required></label>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn btn-primary" type="submit">Login</button>
+      <button id="login-close" class="btn btn-ghost" type="button">Cancel</button>
+      <p class="small">Forgot your password? Ask your admin or manager to set a temporary one.</p>
+    </form>
+  </dialog>
+</body>
+</html>
